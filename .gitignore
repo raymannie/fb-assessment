@@ -20,12 +20,18 @@ logs
 npm-debug.log*
 
 # Env (only .env.example is committed)
-.env
-.env.*
 !.env.example
 
 # Editor / OS
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+.vercel
+
+# Personal working files: not part of the submission
+PROMPTS.md
+BRIEF.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
